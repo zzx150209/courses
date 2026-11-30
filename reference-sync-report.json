@@ -1,0 +1,498 @@
+{
+  "source": "https://showball.ac.cn/",
+  "files": 965,
+  "unavailable": [
+    {
+      "path": "memos/lec-021.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "momos/courses.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\ACAM-Trie.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\ACAM-eg.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\ACAM-htb.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\ACAM.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-4.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-5.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM-7.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM4.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\SAM5.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\“好区间问题”0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\“好区间问题”1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二分0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二分1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二分2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二维前缀和与差分0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二维前缀和与差分1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二维前缀和与差分2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二维前缀和与差分3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\二维数组.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\冒泡排序.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分拓展0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分拓展1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分拓展2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\前缀和与差分拓展3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\剪枝0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\剪枝2.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\双指针0.gif",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\双指针1.gif",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\字符串.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\归并排序.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\快速排序0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\快速选择.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\指针0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\指针1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\指针2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\数字拆分.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\数组.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\数组2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\汉诺塔.gif",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\测试状态.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\煮肠粉.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\编码与位运算1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\贪心0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\贪心1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\贪心2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\贪心3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换0.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换1.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换10.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换11.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换12.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换13.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换14.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换2.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换3.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换4.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换5.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换6.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换7.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换8.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\进制转换9.svg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\选择排序.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/.\\img\\递归.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "memos/lec-005.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_AMS-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_AMS-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Caligraphic-Bold.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Caligraphic-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Fraktur-Bold.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Fraktur-Bold.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Fraktur-Bold.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Fraktur-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Fraktur-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Bold.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Bold.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-BoldItalic.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-BoldItalic.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-BoldItalic.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Italic.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Italic.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Italic.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Main-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Math-BoldItalic.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Math-BoldItalic.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Math-BoldItalic.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Math-Italic.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Math-Italic.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Bold.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Bold.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Italic.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Italic.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_SansSerif-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Script-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Script-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Script-Regular.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size1-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size1-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size2-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size2-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size3-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size3-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size4-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Size4-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Typewriter-Regular.ttf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Typewriter-Regular.woff",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "exams/assets/fonts/KaTeX_Typewriter-Regular.woff2",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "handbook/assets/assets/search-index.json",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}
