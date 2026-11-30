@@ -1,0 +1,29 @@
+name: Sync Showball reference
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/site-sync/sync.py'
+      - '.github/workflows/sync-showball.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: reference-site-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate public reference assets
+        run: python3 tools/site-sync/sync.py
+      - name: Commit website update
+        run: |
+          git config user.name 'Showball site sync'
+          git config user.email 'site-sync@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update course site to current Showball learning and training layout'
+            git push origin HEAD:main
+          fi
